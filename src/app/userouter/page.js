@@ -22,3 +22,14 @@ const page = () => {
 };
 
 export default page;
+
+
+// router.push("/courses")-- Naye route par jaata hai aur browser history mein entry      add karta hai(Back button se wapas aa sakte hain).
+
+//   router.replace("/dashboard")	Current URL ko replace karta hai bina history mein add kiye(Login / Logout ke baad best, taaki Back dabane par wapas login screen na khule).
+
+//   router.back()	Browser ke Back button jaisa—ek step pichhle page par le jaata hai.
+
+//   router.forward()	Browser ke Forward button jaisa—ek step aage ke page par le jaata hai.
+
+//   router.refresh()	Current route ko server se dobara fetch karke fresh data dikhata  hai, bina React state ya scroll position khoye (e.g. naya course add karne ke baad list update karna).
