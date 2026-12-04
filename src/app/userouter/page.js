@@ -23,6 +23,20 @@ const page = () => {
 
 export default page;
 
+// 4. Server Component Mein Redirect Kaise Karein?
+// Kyunki useRouter() Server Components mein nahi chalta, wahan redirect() function (next/navigation se) use hota hai:
+// import { redirect } from "next/navigation";
+
+// export default async function ProtectedPage() {
+//   const isLoggedIn = false;
+
+//   if (!isLoggedIn) {
+//     redirect("/login");
+//   }
+
+//   return <h1>Secret Dashboard</h1>;
+// }
+
 
 // router.push("/courses")-- Naye route par jaata hai aur browser history mein entry      add karta hai(Back button se wapas aa sakte hain).
 
