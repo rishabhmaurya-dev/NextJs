@@ -1,0 +1,4 @@
+parallel routes
+--------------------
+Next.js App Router mein Parallel Routes aapko ek hi layout ke andar ek saath (simultaneously) ek se zyada pages render karne ki सुविधा dete hain. Yeh complex dashboards (jaise analytics + team + notifications ek hi screen par) ya conditional views (jaise logged-in user ko dashboard aur guest ko login page dikhana) ke liye use hote hain.
+
