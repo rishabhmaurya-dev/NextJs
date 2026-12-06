@@ -1,14 +1,16 @@
 import ClientCourses from "./ClientCourses";
 async function getCOurses() {
   await new Promise((r) => setTimeout(r, 1500));
-  return ["MERN Stack", "Next.js 16"];
+  return ["MERN Stack", "Next.js 16", "abc"];
 }
 
 const page = async () => {
   const data = await getCOurses();
+  const renderedAt = new Date().toISOString();
   return (
     <div>
       <h1>Server fetch</h1>
+      <p>Rendered at: {renderedAt}</p>
       <ul>
         {data.map((c) => (
           <li key={c}>{c}</li>
@@ -21,8 +23,6 @@ const page = async () => {
 };
 
 export default page;
-
-
 
 // SSR steps (Next.js Server Component)
 // Browser route maangta hai (GET /demo).
