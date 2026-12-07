@@ -2,3 +2,15 @@ parallel routes
 --------------------
 Next.js App Router mein Parallel Routes aapko ek hi layout ke andar ek saath (simultaneously) ek se zyada pages render karne ki सुविधा dete hain. Yeh complex dashboards (jaise analytics + team + notifications ek hi screen par) ya conditional views (jaise logged-in user ko dashboard aur guest ko login page dikhana) ke liye use hote hain.
 
+Streaming
+--------------------
+Streaming ka matlab server poora page khatam hone ka wait nahi karta—jo part ready hai (hero, layout) wo pehle bhej deta hai, aur slow DB part baad me usi HTTP response me chipka deta hai.
+
+Bina streaming ke ek slow MongoDB query poore page ko rok leti hai. <Suspense> ke saath fast shell turant dikhta hai, aur slow component fallback replace karke aa jaata hai.
+
+Do tarikeTarika = loading.js,<Suspense>
+
+
+Partial Prerendering (PPR)
+----------------------------
+Partial Prerendering (PPR) ek hi route me static shell build par banata hai aur dynamic holes ko request time par stream karta hai—jo static shell + <Suspense> pattern tum abhi dekh rahe the, PPR usi ka Next.js model hai.
